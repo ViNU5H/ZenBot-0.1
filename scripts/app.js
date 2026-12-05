@@ -6,7 +6,7 @@
 const API_KEY = "PASTE_YOUR_GEMINI_API_KEY_HERE";
 
 // Gemini model
-const MODEL = "gemini-2.5-flash";
+const MODEL = "gemini-3.5-flash-lite";
 
 // Gemini API URL
 const API_URL =
@@ -39,11 +39,11 @@ function addMessage(role, text) {
 
   const bubble = document.createElement("div");
 
-  const bubbleColor =
-    role === "user"
-      ? "bg-indigo-600 text-white"
-      : "bg-slate-800 text-slate-100";
-
+const bubbleColor =
+  role === "user"
+    ? "bg-white text-black"
+    : "bg-neutral-800 text-neutral-100";
+    
   bubble.className = `
     ${bubbleColor}
     max-w-[85%]
