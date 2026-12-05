@@ -1,11 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ZenBot | AI Chatbot</title>
+
+  <!-- Generated Tailwind CSS -->
+  <link rel="stylesheet" href="./styles/output.css" />
 </head>
-<body>
-  
+
+<body class="flex min-h-screen flex-col bg-slate-950 font-sans text-slate-100">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800 bg-slate-900/70 px-5 py-4">
+    <div class="mx-auto flex max-w-4xl items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div
+          class="flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-500 text-xl font-bold text-white"
+        >
+          Z
+        </div>
+
+        <div>
+          <h1 class="text-lg font-bold">
+            ZenBot
+          </h1>
+
+          <p class="text-sm text-slate-400">
+            Your AI assistant
+          </p>
+        </div>
+      </div>
+
+      <!-- New chat button -->
+      <button
+        id="clear"
+        type="button"
+        class="rounded-xl border border-slate-700 px-4 py-2 text-sm font-medium transition hover:bg-slate-800"
+      >
+        New chat
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Chat area -->
+  <main class="mx-auto flex w-full max-w-4xl flex-1 flex-col px-4 sm:px-6">
+
+    <!-- Messages appear here -->
+    <div
+      id="messages"
+      aria-live="polite"
+      class="flex-1 space-y-4 py-8"
+    >
+
+      <!-- Welcome screen -->
+      <div id="welcome" class="pt-16 text-center sm:pt-24">
+
+        <div
+          class="mx-auto flex h-16 w-16 items-center justify-center rounded-3xl bg-indigo-500/15 text-3xl text-indigo-400"
+        >
+          ✦
+        </div>
+
+        <h2 class="mt-6 text-3xl font-bold sm:text-4xl">
+          Hello, I'm ZenBot
+        </h2>
+
+        <p class="mx-auto mt-3 max-w-md text-base leading-7 text-slate-400">
+          Ask me anything, explore new ideas, or get help with your code.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- Message form -->
+    <form
+      id="form"
+      class="sticky bottom-0 bg-slate-950 py-4"
+    >
+
+      <div
+        class="flex items-end gap-3 rounded-2xl border border-slate-700 bg-slate-900 p-3 shadow-lg"
+      >
+
+        <textarea
+          id="input"
+          rows="1"
+          maxlength="4000"
+          required
+          placeholder="Message ZenBot..."
+          aria-label="Your message"
+          class="max-h-40 flex-1 resize-none bg-transparent px-2 py-2 text-base text-white outline-none placeholder:text-slate-500"
+        ></textarea>
+
+        <button
+          id="send"
+          type="submit"
+          class="rounded-xl bg-indigo-500 px-5 py-2.5 font-semibold text-white transition hover:bg-indigo-400 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          Send
+        </button>
+
+      </div>
+
+      <p class="mt-3 text-center text-xs text-slate-500">
+        ZenBot can make mistakes. Check important information.
+      </p>
+
+    </form>
+  </main>
+
+  <!-- Chatbot JavaScript -->
+  <script src="./scripts/app.js"></script>
+
 </body>
 </html>
